@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#160d2d">
+<title>ANGAD ❤️ SAKSHI — Our Little Universe</title>
+<style>
+:root{--pink:#ff79ad;--gold:#ffd98a;--ink:#160d2d}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;font-family:Georgia,serif;color:#fff;background:#10091f}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+#app{height:100dvh;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 22%,#72508a 0,#30234c 42%,#10091f 100%)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#ffd98a 1px,transparent 1.5px);background-size:57px 61px,91px 83px;background-position:0 0,22px 30px;opacity:.5;animation:twinkle 4s infinite alternate}
+@keyframes twinkle{to{opacity:.85}}
+.top{position:absolute;z-index:10;top:10px;left:0;right:0;display:flex;justify-content:center;gap:7px;flex-wrap:wrap;padding:0 8px}
+.pill{background:#211638dd;border:1px solid #ffffff30;border-radius:30px;padding:9px 13px;font-size:12px;box-shadow:0 4px 15px #0005}
+.pill:active,.action:active{transform:scale(.96)}
+.scene{position:absolute;inset:0;display:none;overflow:hidden}.scene.active{display:block}
+.room{position:absolute;inset:0;background:linear-gradient(180deg,#b28d70 0 57%,#533b52 57% 100%)}
+.wall{position:absolute;left:0;right:0;top:0;height:59%;background:linear-gradient(120deg,#d7b78e,#98765f 55%,#d3b08a);border-bottom:8px solid #684b55}
+.floor{position:absolute;bottom:0;left:-20%;width:140%;height:43%;background:repeating-linear-gradient(0deg,#543d54 0 2px,#6c4c5b 2px 55px),repeating-linear-gradient(90deg,transparent 0 85px,#3c2b45 86px 88px);transform:perspective(400px) rotateX(18deg);transform-origin:top}
+.window{position:absolute;right:8%;top:12%;width:30%;height:29%;border:9px solid #54374a;background:linear-gradient(#192a58,#ed9cb3);box-shadow:0 0 0 3px #e9c995}
+.window:after{content:"✦  ·  ✧  ·  ✦";position:absolute;top:15%;left:5%;font-size:20px;color:#fff}
+.frame{position:absolute;top:16%;left:8%;width:31%;height:26%;background:#5b3446;border:8px solid #d9b982;box-shadow:0 6px 10px #422b3d}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame small{position:absolute;bottom:-22px;left:0;font:11px Arial;color:#fff}
+.banner{position:absolute;top:8%;left:50%;transform:translateX(-50%);font:clamp(24px,6vw,48px) Georgia;color:#ffe5aa;text-shadow:0 3px 10px #a44a84;white-space:nowrap}
+.couple{position:absolute;left:50%;bottom:15%;transform:translateX(-50%);width:190px;height:260px;display:flex;align-items:end;justify-content:center;gap:0;filter:drop-shadow(0 10px 8px #1a102b88);transition:transform .5s}
+.person{width:88px;height:180px;position:relative;transform-origin:bottom center}
+.person.girl{margin-right:-5px}.person.boy{margin-left:-5px}
+.head{position:absolute;top:4px;left:21px;width:49px;height:53px;border-radius:46% 46% 42% 42%;background:linear-gradient(120deg,#6b392c,#2a171e);box-shadow:inset -7px -5px #160e18}
+.hair{position:absolute;top:-7px;left:16px;width:59px;height:36px;border-radius:50% 50% 35% 35%;background:#17121c;z-index:2}
+.body{position:absolute;top:54px;left:20px;width:50px;height:78px;border-radius:14px 14px 7px 7px;background:#e9b84e;clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}
+.boy .body{background:#8c245a;clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
+.skirt{position:absolute;top:111px;left:6px;width:78px;height:70px;background:linear-gradient(90deg,#b77a24,#ffe28a,#b77a24);clip-path:polygon(28% 0,72% 0,100% 100%,0 100%);border-bottom:5px solid #70442d}
+.boy .skirt{display:none}
+.leg{position:absolute;top:169px;left:28px;width:12px;height:32px;background:#241b2a;border-radius:4px}.leg.two{left:51px}
+.shoe{position:absolute;top:194px;left:19px;width:26px;height:10px;border-radius:50%;background:#211626}.shoe.two{left:45px}
+.nameTag{position:absolute;top:-20px;left:0;right:0;text-align:center;font:11px Arial;background:#241638cc;border-radius:15px;padding:3px}
+.heart{position:absolute;left:50%;top:28%;font-size:34px;color:#ff7aa8;animation:float 2s ease-in-out infinite}
+@keyframes float{50%{transform:translate(-50%,-14px) scale(1.15)}}
+.couple .heart{transform:translateX(-50%)}
+.balloons{position:absolute;top:12%;left:5%;right:5%;display:flex;justify-content:space-around;font-size:42px;opacity:.9}
+.table{position:absolute;bottom:14%;left:50%;transform:translateX(-50%);width:170px;height:70px;background:#6b3d50;border-radius:50%;border-bottom:12px solid #42283b;z-index:2}
+.cake{position:absolute;bottom:calc(14% + 45px);left:50%;transform:translateX(-50%);font-size:62px;z-index:3}
+.clock{position:absolute;top:17%;left:50%;transform:translateX(-50%);width:min(65vw,270px);aspect-ratio:1;border:10px double #e9c77d;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#17234e,#090e2d);box-shadow:0 0 40px #b98bff66}
+.clock strong{font-size:clamp(60px,17vw,100px);color:#ffe3a0;text-shadow:0 0 20px #f5c76b}
+.caption{position:absolute;bottom:8%;left:8%;right:8%;text-align:center;font-size:clamp(16px,4vw,22px);text-shadow:0 2px 8px #000}
+.actions{position:absolute;z-index:9;bottom:14px;right:10px;display:grid;grid-template-columns:repeat(2,75px);gap:7px}
+.action{background:#251638e8;border:1px solid #ffffff35;border-radius:18px;padding:10px 5px;font:12px Arial;box-shadow:0 5px 15px #0005}
+.joy{position:absolute;z-index:9;bottom:20px;left:14px;width:82px;height:82px;border-radius:50%;background:#ffffff20;border:2px solid #ffffff55;display:grid;place-items:center;color:#fff9;font-size:25px;touch-action:none}
+.overlay{position:absolute;z-index:20;inset:0;background:#10091fdc;display:flex;align-items:center;justify-content:center;padding:22px;text-align:center}
+.panel{max-width:440px;width:100%;padding:28px 20px;border:1px solid #ffe0ad66;border-radius:25px;background:linear-gradient(145deg,#392448,#17112c);box-shadow:0 20px 60px #0008}
+.panel h1{font-size:clamp(30px,8vw,48px);margin:0 0 8px;color:#ffe1a3}.panel p{line-height:1.6;color:#f7dce9}
+.primary{background:linear-gradient(90deg,#d64f8c,#a94f9b);padding:13px 24px;border-radius:30px;margin-top:12px;box-shadow:0 7px 20px #0005}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:12px}
+.gallery img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:9px;border:1px solid #ffffff44}
+.toast{position:absolute;z-index:30;left:50%;bottom:115px;transform:translateX(-50%);background:#241638ed;border:1px solid #ffffff55;border-radius:20px;padding:11px 16px;white-space:nowrap;opacity:0;transition:.3s;pointer-events:none}.toast.show{opacity:1}
+@media(min-width:700px){.couple{bottom:12%;transform:translateX(-50%) scale(1.15)}.actions{right:calc(50% - 260px)}.joy{left:calc(50% - 260px)}}
+</style></head>
+<body><main id="app">
+<div class="stars"></div>
+<div class="top"><button class="pill" id="back">↶ Back to 2026</button><button class="pill" id="story">▶ Play our story</button><button class="pill" id="music">♫ Music on</button></div>
+<section class="scene active" id="roomScene"><div class="room"><div class="wall"></div><div class="floor"></div><div class="window"></div><div class="frame"><img src="photos/couple-1.jpg" onerror="this.style.opacity=0"><small>Our favourite memory</small></div><div class="banner">Our Little Universe</div><div class="balloons">🎈 ✨ 🎈 💗 🎈</div>
+<div class="couple" id="couple"><div class="person girl"><span class="nameTag">Sakshi</span><div class="hair"></div><div class="head"></div><div class="body"></div><div class="skirt"></div><div class="leg"></div><div class="leg two"></div><div class="shoe"></div><div class="shoe two"></div></div><div class="person boy"><span class="nameTag">Angad</span><div class="hair"></div><div class="head"></div><div class="body"></div><div class="leg"></div><div class="leg two"></div><div class="shoe"></div><div class="shoe two"></div></div><div class="heart">♥</div></div>
+</div></section>
+<section class="scene" id="clockScene"><div class="stars"></div><div class="banner" style="top:9%">A moment to remember</div><div class="clock"><strong id="count">3</strong></div><div class="caption">Hold my hand. Count with me…</div><div class="couple" style="bottom:9%;transform:translateX(-50%) scale(.65)"><div class="person girl"><div class="hair"></div><div class="head"></div><div class="body"></div><div class="skirt"></div></div><div class="person boy"><div class="hair"></div><div class="head"></div><div class="body"></div></div></div></section>
+<section class="scene" id="partyScene"><div class="stars"></div><div class="banner">2027 ✨</div><div class="balloons" style="top:23%">🎈 💖 🎈 🥂 🎈</div><div class="table"></div><div class="cake">🎂</div><div class="couple" style="bottom:20%;transform:translateX(-50%) scale(.75)"><div class="person girl"><div class="hair"></div><div class="head"></div><div class="body"></div><div class="skirt"></div></div><div class="person boy"><div class="hair"></div><div class="head"></div><div class="body"></div></div></div><div class="caption">Happy New Year, Angad & Sakshi! ❤️</div></section>
+<section class="scene" id="galleryScene"><div class="panel" style="position:absolute;top:18%;left:50%;transform:translateX(-50%);width:min(90%,430px)"><h1>Our Memories</h1><p>Every picture tells a little piece of our story.</p><div class="gallery" id="gallery"></div><button class="primary" id="closeGallery">Back to our story</button></div></section>
+<div class="joy" id="joy">✥</div><div class="actions"><button class="action" data-act="Wish">Wish ✨</button><button class="action" data-act="Hug">Hug 🤗</button><button class="action" data-act="Kiss">Kiss 💋</button><button class="action" data-act="Dance">Dance 💃</button><button class="action" data-act="Photos">Photos 📸</button><button class="action" data-act="Letter">Letter 💌</button></div>
+<div class="toast" id="toast"></div>
+<div class="overlay" id="intro"><div class="panel"><div style="font-size:48px">💗</div><h1>ANGAD ❤️ SAKSHI</h1><p>Two hearts, one beautiful little universe.<br>Our story begins here…</p><button class="primary" id="enter">Enter our world ♥</button><p style="font-size:11px">Tip: turn on music after entering.</p></div></div>
+<div class="overlay" id="letter" style="display:none"><div class="panel"><div style="font-size:40px">💌</div><h1>Dear Sakshi</h1><p>Some people make ordinary moments feel magical. You are that beautiful part of my story. May we keep collecting smiles, memories and little adventures together. — Angad ❤️</p><button class="primary" id="letterClose">Close</button></div></div>
+</main>
+<script>
+const $=s=>document.querySelector(s), scenes=['roomScene','clockScene','partyScene'];let scene=0,musicOn=false,audioCtx=null,storyTimer=null,toastTimer=null;
+function showScene(n){scene=(n+3)%3;scenes.forEach((id,i)=>$('#'+id).classList.toggle('active',i===scene));}
+function toast(t){let el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
+function sound(freq=520,dur=.16){if(!audioCtx)return;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.12,audioCtx.currentTime+.02);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+dur);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur+.03)}
+function music(){audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();audioCtx.resume();musicOn=!musicOn;$('#music').textContent=musicOn?'♫ Music on':'♫ Music off';if(musicOn){let notes=[392,440,523,440,349,392,440,392,330,392,440,523];let i=0;function play(){if(!musicOn)return;sound(notes[i++%notes.length],.38);setTimeout(play,470)}play();toast('Romantic melody playing ♫')}else toast('Music paused')}
+$('#music').onclick=music;
+$('#enter').onclick=()=>{$('#intro').style.display='none';sound(523);toast('Welcome to your little universe ❤️')};
+$('#back').onclick=()=>{showScene(0);toast('Back to 2026…')};
+function runStory(){let steps=[()=>{showScene(0);toast('It all started with a beautiful hello…')},()=>toast('A thousand little memories, one special person.'),()=>{showScene(1);let c=3;$('#count').textContent=c;let t=setInterval(()=>{c--;$('#count').textContent=c>0?c:'♥';if(c<=0){clearInterval(t);setTimeout(()=>{showScene(2);toast('A new chapter begins! 🎆')},900)}},850)},()=>{showScene(2);toast('Happy New Year, Angad & Sakshi! ❤️')}];let i=0;steps[i++]();clearInterval(storyTimer);storyTimer=setInterval(()=>{if(i>=steps.length){clearInterval(storyTimer);return}steps[i++]()},2600)}
+$('#story').onclick=runStory;
+document.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>{let a=b.dataset.act;sound(a==='Kiss'?740: a==='Hug'?440:560);if(a==='Wish')toast('May our story stay full of love and smiles ✨');if(a==='Hug'){let c=$('#couple');c.style.transform='translateX(-50%) scale(1.12)';toast('A warm hug for you both 🤗');setTimeout(()=>c.style.transform='translateX(-50%)',900)}if(a==='Kiss')toast('A little kiss, just for you 💋');if(a==='Dance'){let c=$('#couple');c.animate([{transform:'translateX(-50%) rotate(-7deg)'},{transform:'translateX(-50%) rotate(7deg)'},{transform:'translateX(-50%) rotate(-7deg)'},{transform:'translateX(-50%)'}],{duration:900});toast('Dance with me! 💃')}if(a==='Photos'){$('#galleryScene').classList.add('active');$('#roomScene').classList.remove('active');let g=$('#gallery');g.innerHTML='';for(let i=1;i<=15;i++){let im=document.createElement('img');im.src='photos/'+(i<=5?'angad-':i<=10?'sakshi-':'couple-')+(i<=5?i:i<=10?i-5:i-10)+'.jpg';im.onerror=()=>im.style.background='linear-gradient(135deg,#58324f,#b66c91)';g.appendChild(im)}}if(a==='Letter')$('#letter').style.display='flex'});
+$('#closeGallery').onclick=()=>{$('#galleryScene').classList.remove('active');showScene(0)};$('#letterClose').onclick=()=>$('#letter').style.display='none';
+let startX=0,startY=0;const joy=$('#joy');joy.addEventListener('pointerdown',e=>{startX=e.clientX;startY=e.clientY;joy.setPointerCapture(e.pointerId)});joy.addEventListener('pointermove',e=>{if(!e.buttons)return;let dx=Math.max(-24,Math.min(24,e.clientX-startX)),dy=Math.max(-24,Math.min(24,e.clientY-startY));joy.style.transform=`translate(${dx}px,${dy}px)`;$('#couple').style.transform=`translate(calc(-50% + ${dx*1.3}px),${dy}px)`});joy.addEventListener('pointerup',()=>{joy.style.transform='';$('#couple').style.transform='translateX(-50%)'});
+</script></body></html>
